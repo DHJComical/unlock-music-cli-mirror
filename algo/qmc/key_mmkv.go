@@ -8,10 +8,10 @@ import (
 	"runtime"
 
 	"github.com/samber/lo"
+	mmkv "github.com/unlock-music/go-mmkv"
 	"go.uber.org/zap"
 	"golang.org/x/exp/slices"
 	"golang.org/x/text/unicode/norm"
-	"unlock-music.dev/mmkv"
 )
 
 var streamKeyVault mmkv.Vault
