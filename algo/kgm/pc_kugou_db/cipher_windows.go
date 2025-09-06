@@ -1,7 +1,7 @@
 package pc_kugou_db
 
 // ported from lib_um_crypto_rust:
-//   https://git.unlock-music.dev/um/lib_um_crypto_rust/src/tag/v0.1.10/um_crypto/kgm/src/pc_db_decrypt
+//   https://git.um-react.app/um/lib_um_crypto_rust/src/tag/v0.1.10/um_crypto/kgm/src/pc_db_decrypt
 
 import (
 	"bytes"
