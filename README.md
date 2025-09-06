@@ -22,7 +22,7 @@ Original: Web Edition https://git.unlock-music.dev/um/web
 
 - Requirements: **Golang 1.23.3**
 
-1. run `go install unlock-music.dev/cli/cmd/um@master`
+1. run `go install git.um-react.app/um/cli/cmd/um@master`
 
 ### Build from repo source
 

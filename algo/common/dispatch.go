@@ -5,8 +5,8 @@ import (
 	"path/filepath"
 	"strings"
 
+	"git.um-react.app/um/cli/internal/utils"
 	"go.uber.org/zap"
-	"unlock-music.dev/cli/internal/utils"
 )
 
 type QMCKeys map[string]string

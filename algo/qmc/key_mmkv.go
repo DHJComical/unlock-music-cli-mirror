@@ -5,10 +5,10 @@ import (
 	"os"
 	"path/filepath"
 
+	"git.um-react.app/um/cli/algo/common"
+	"git.um-react.app/um/cli/internal/utils"
 	go_mmkv "github.com/unlock-music/go-mmkv"
 	"go.uber.org/zap"
-	"unlock-music.dev/cli/algo/common"
-	"unlock-music.dev/cli/internal/utils"
 )
 
 func mergeMMKVKeys(keys ...common.QMCKeys) common.QMCKeys {

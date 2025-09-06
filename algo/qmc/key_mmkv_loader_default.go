@@ -3,8 +3,8 @@
 package qmc
 
 import (
+	"git.um-react.app/um/cli/algo/common"
 	"go.uber.org/zap"
-	"unlock-music.dev/cli/algo/common"
 )
 
 func LoadMMKVOrDefault(path string, key string, logger *zap.Logger) (result common.QMCKeys, err error) {

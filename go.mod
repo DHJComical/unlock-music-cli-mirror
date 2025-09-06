@@ -1,4 +1,4 @@
-module unlock-music.dev/cli
+module git.um-react.app/um/cli
 
 go 1.25.1
 
