@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v0.2.15] - 2025-09-09
+
+### Added
+- Support MMKV dump in QQMusic Mac 10.x (AppStore version).
+
 ## [v0.2.14] - 2025-09-08
 
 ### Added
