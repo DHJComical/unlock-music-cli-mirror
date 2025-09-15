@@ -7,22 +7,32 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [v0.2.16] - 2025-09-09
+## [v0.2.18] - 2025-09-15
+
+### Changed
+- Fix `musicex\0` tag parsing.
+
+## [v0.2.17] - 2025-09-09 ⚠️ **(Broken Release)**
 
 ### Changed
 - Update RegEx used to extract UDID in plist.
 
-## [v0.2.15] - 2025-09-09
+## [v0.2.16] - 2025-09-09 ⚠️ **(Broken Release)**
+
+### Changed
+- Update RegEx used to extract UDID in plist.
+
+## [v0.2.15] - 2025-09-09 ⚠️ **(Broken Release)**
 
 ### Added
 - Support MMKV dump in QQMusic Mac 10.x (AppStore version).
 
-## [v0.2.14] - 2025-09-08
+## [v0.2.14] - 2025-09-08 ⚠️ **(Broken Release)**
 
 ### Added
 - Support MMKV dump in QQMusic Mac 10.x.
 
-## [v0.2.13] - 2025-09-06
+## [v0.2.13] - 2025-09-06 ⚠️ **(Broken Release)**
 
 ### Changed
 - Updated project namespace and repository URLs to new url
