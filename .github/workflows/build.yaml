@@ -6,7 +6,7 @@ on:
       - "**/*.go"
       - "go.mod"
       - "go.sum"
-      - ".github/workflows/*.yml"
+      - ".github/workflows/*"
   pull_request:
     branches: [ mirror ]
     types: [ opened, synchronize, reopened ]
