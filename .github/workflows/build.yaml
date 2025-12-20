@@ -82,11 +82,6 @@ jobs:
         run: |
           mkdir -p dist prepare
       - name: Download artifacts
-        uses: christopherhx/gitea-download-artifact@v4
-        with:
-          path: prepare
-          pattern: um-*
-      - name: Download artifacts
         uses: actions/download-artifact@v4
         with:
           path: prepare
