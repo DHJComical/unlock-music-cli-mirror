@@ -87,8 +87,8 @@ jobs:
           pattern: um-*
       - name: repack archive
         run: |
-          apt-get update
-          apt-get install -y strip-nondeterminism
+          sudo apt-get update
+          sudo apt-get install -y strip-nondeterminism
           ./misc/repack.sh "${{ steps.vars.outputs.git_tag }}"
       - name: Publish all-in-one archive
         uses: christopherhx/gitea-upload-artifact@v4
