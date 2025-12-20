@@ -77,7 +77,7 @@ jobs:
       - name: Setup vars
         id: vars
         run: |
-          echo "::set-output name=git_tag::$(git describe --tags --always)"
+          echo "git_tag=$(git describe --tags --always)" >> $GITHUB_OUTPUT
       - name: prepare archive
         run: |
           mkdir -p dist prepare
